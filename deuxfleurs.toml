@@ -447,6 +447,10 @@ from = "/assets/documents/2021/accord-de-participation.pdf/index.html"
 to = "/documents/2021-accord-de-participation/"
 
 [[redirects]]
+from = "/documents/economique/index.html"
+to = "/documents/categories/economiques/"
+
+[[redirects]]
 from = "/documents/2024/comptes-annuels/index.html"
 to = "/documents/2025-comptes-annuels/"
 
